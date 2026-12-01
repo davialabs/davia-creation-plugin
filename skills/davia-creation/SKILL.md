@@ -17,7 +17,8 @@ ask for a password or token in chat.
 
 Before creating or editing game content, read the MCP resource
 `skill://davia-creation/SKILL.md` from this server using the host's MCP resource
-reader. Discover its resources or resource templates if necessary. This is a
+reader or the server's `read_resource(uri)` tool. Use `list_resources` to
+discover available resources if necessary. This is a
 server-provided resource, not a local file, web URL, or virtual game file:
 the game's `read_file` tool cannot read it.
 

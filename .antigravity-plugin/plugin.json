@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "davia-creation",
+  "displayName": "Davia Creation",
+  "version": "1.0.0",
+  "description": "Open a private Davia game draft in Antigravity to build characters, revise simulation rules, and choose map assets for places in your world.",
+  "logo": "assets/davia-creation-512.png",
+  "suggestedPrompts": [
+    "Show my editable Davia games.",
+    "Summarize the characters in my selected game.",
+    "Find a map asset for a lighthouse."
+  ],
+  "author": { "name": "Davia", "url": "https://davia.ai" },
+  "homepage": "https://github.com/davialabs/davia-creation-plugin#google-antigravity",
+  "repository": "https://github.com/davialabs/davia-creation-plugin",
+  "license": "MIT",
+  "keywords": ["davia", "game-creation", "worldbuilding", "rpg", "mcp"]
+}
