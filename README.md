@@ -13,11 +13,28 @@ server implementation.
 
 - A Davia account and a private editable game draft with a board.
 - A client that supports remote MCP over Streamable HTTP and OAuth.
-- MCP resource reading to load the server's current creation guidance before
-  editing. A host that exposes only tools can inspect files but cannot follow
-  the full editing workflow described by this plugin.
+- Access to the creation guide through your client's MCP resource reader or
+  the server's `read_resource` tool.
 
 ## Connect
+
+### Google Antigravity
+
+Install the plugin from this public repository with the Antigravity CLI:
+
+```sh
+git clone https://github.com/davialabs/davia-creation-plugin.git
+agy plugin install ./davia-creation-plugin
+agy plugin list
+```
+
+In Antigravity, open **Customizations → Installed → MCP Servers**, choose
+**Authenticate** for Davia Creation, and follow the Davia sign-in and consent
+prompts. If Antigravity asks for an authorization code, paste it into the
+Antigravity authentication dialog. Ask “Show my editable Davia games” to
+check the connection. Choose a draft by name before requesting edits.
+
+### Cursor and Grok Bot
 
 The plugin is prepared for submission to the Cursor Marketplace, which is
 used by Grok Bot. It is not yet an approved marketplace listing.
@@ -82,7 +99,10 @@ data.
 ## Package and maintenance
 
 ```text
-.cursor-plugin/plugin.json       Plugin metadata
+.antigravity-plugin/plugin.json  Antigravity metadata
+mcp_config.json                  Antigravity remote MCP connection
+assets/davia-creation-512.png    Antigravity marketplace logo
+.cursor-plugin/plugin.json       Cursor metadata
 mcp.json                         Hosted MCP connection
 skills/davia-creation/SKILL.md    One MCP usage skill
 assets/logo.png                  Davia logo
